@@ -1,13 +1,4 @@
-Student Result Calculator (C++)
-This project is a C++ program that asks the user to enter student information and subject results, then calculates the total and average score for each student. The program works in the terminal and processes the data step by step as it is entered.
-When the program starts, the user is asked to input how many students there are. Based on this number, the program stores the names of the students. For every student, the user then enters how many subjects they have and the score for each subject. After all the subject results are entered, the program calculates the sum of the scores and finds the average by dividing the total by the number of subjects.
-The results for each student are displayed immediately before moving on to the next student. This makes it easier to see the output clearly for every individual student instead of mixing everything together.
-The program uses arrays, loops, and basic arithmetic operations. Nested loops are used to handle multiple students and multiple subjects per student. Variables for total and average are reset after each student so that the calculations do not affect the next one.
-This project was mainly written to practice core C++ concepts such as:
-taking user input
-working with arrays
-using loops correctly
-performing calculations
-organizing program flow
-The program does not save data permanently and once it ends, all the information is lost. It also does not allow editing or modifying data after it has been entered. Each run of the program starts fresh.
-Overall, this project helped reinforce how structured input and calculations can be handled in C++. It is a learning-focused program meant to improve understanding rather than to act as a complete student management system.
+Student Database – Version 2
+Version 2 of the Student Database is an interactive C++ program that allows you to store, manage, and analyze student academic data in a flexible and user-friendly way. Users can enter student names, define custom names for subjects, and record scores for each subject. Once all the information is entered, a simple command system lets you explore individual student profiles, calculate totals and averages, and see how students rank against one another.
+Compared to the very first version, this edition is much more sophisticated. In Version 1, data was calculated for each student and immediately forgotten, which made it impossible to compare or revisit. Version 2, however, keeps all student data in memory throughout the session, making it easy to retrieve and analyze. The subjects are now consistent for all students and can be given meaningful names, whereas previously each student could have a separate set of subjects. You can interact with the program through a command interface, asking it to show a student’s profile, display totals, averages, or ranks, or simply exit when you’re done. Input handling has also improved significantly — it now supports names with spaces, checks that numbers are valid, and manages newlines properly. Finally, calculations are more accurate since averages are stored as floating-point numbers instead of integers.
+This version turns the program from a simple calculator into a genuine mini database, giving users the ability to explore and analyze student performance dynamically.
