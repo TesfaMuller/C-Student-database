@@ -1,13 +1,7 @@
-Student Result Calculator (C++)
-This project is a C++ program that asks the user to enter student information and subject results, then calculates the total and average score for each student. The program works in the terminal and processes the data step by step as it is entered.
-When the program starts, the user is asked to input how many students there are. Based on this number, the program stores the names of the students. For every student, the user then enters how many subjects they have and the score for each subject. After all the subject results are entered, the program calculates the sum of the scores and finds the average by dividing the total by the number of subjects.
-The results for each student are displayed immediately before moving on to the next student. This makes it easier to see the output clearly for every individual student instead of mixing everything together.
-The program uses arrays, loops, and basic arithmetic operations. Nested loops are used to handle multiple students and multiple subjects per student. Variables for total and average are reset after each student so that the calculations do not affect the next one.
-This project was mainly written to practice core C++ concepts such as:
-taking user input
-working with arrays
-using loops correctly
-performing calculations
-organizing program flow
-The program does not save data permanently and once it ends, all the information is lost. It also does not allow editing or modifying data after it has been entered. Each run of the program starts fresh.
-Overall, this project helped reinforce how structured input and calculations can be handled in C++. It is a learning-focused program meant to improve understanding rather than to act as a complete student management system.
+This project is a C++ student database program that has grown through multiple versions. Version 3 is the most complete and functional version so far, designed to store student records, manage them through commands, and keep the data available even after the program is closed.
+In this version, student information is organized using structured data. Each student has a unique ID, a name, subject scores, a total score, an average, and a rank. Subjects are shared across all students, and their names are defined when a database is created. All data is saved to files, which allows databases to be reopened and updated later instead of being recreated every time the program runs.
+The program supports opening different databases using numeric keys. Once a database is opened, the user interacts with it using text commands. It is possible to create a new database, display student information either for a specific student or for all students, update existing records, add new students, and remove students from the database. Any change to the data automatically updates totals, averages, and rankings to keep the results consistent.
+Strong input validation is applied throughout the program. The system checks for invalid commands, incorrect input types, out-of-range values, and nonexistent student IDs. This prevents crashes and ensures the database remains stable during use. Rankings are recalculated whenever records change, and averages are stored as floating-point values for better accuracy.
+Key features of Version 3 include persistent storage using files, support for multiple databases selected by key, unique student ID assignment, command-based interaction, full record editing including adding and deleting students, automatic recalculation of totals, averages, and ranks, shared and named subjects, and consistent input validation across all operations.
+Compared to earlier versions, this version moves beyond temporary, one-time calculations and introduces long-term data storage and management. Earlier versions handled student data only during execution, while Version 3 allows information to be reused, modified, and expanded over time.
+This project reflects steady progress in understanding program structure, data organization, and user interaction in C++, and it represents the current stage of development in that learning process.
