@@ -99,7 +99,6 @@ else if(a=="update"){
         break; }
   else if(vv=="delete"){
     erase();
-    cout<<"successfully deleted!\n";
         break; } 
   else {
     cout<<"Enter a valid command\n";    
@@ -327,9 +326,14 @@ for(cb;cb<(i-1);cb++){
    arr[cb].sum = arr[cb+1].sum;
    arr[cb].average = arr[cb+1].average;} }
  i--;
+ if(i==0){
+   cout<<"Deleted Successfully! There's No one left\n";
+   neu();
+   return; }
  rankn();
  fl();
- filing();  }
+ filing();  
+ cout<<"successfully deleted!\n";}
  
  
  void load(){
@@ -439,7 +443,7 @@ struct sam{
  string ok;
  string ko; } ;
  sam str[30];
-string gg=".txt";
+string gg="db.txt";
 
 mm.open("ROM");
 for(int ab=0;ab<30;ab++){
